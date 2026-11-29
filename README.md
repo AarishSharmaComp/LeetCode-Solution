@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0071-simplify-path) |
 | [0091-decode-ways](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0115-distinct-subsequences) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0224-basic-calculator) |
