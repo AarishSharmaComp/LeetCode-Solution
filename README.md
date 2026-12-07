@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0079-word-search](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0084-largest-rectangle-in-histogram) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0079-word-search](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0200-number-of-islands) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0289-game-of-life](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0495-teemo-attacking) |
 ## Linked List
