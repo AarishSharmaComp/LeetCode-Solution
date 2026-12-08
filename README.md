@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0044-wildcard-matching) |
+| [0063-unique-paths-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
 | [0091-decode-ways](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0097-interleaving-string](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0097-interleaving-string) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0084-largest-rectangle-in-histogram) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0200-number-of-islands) |
