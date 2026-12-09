@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0043-multiply-strings) |
 | [0089-gray-code](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0089-gray-code) |
 | [0224-basic-calculator](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0224-basic-calculator) |
 | [0273-integer-to-english-words](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0273-integer-to-english-words) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0022-generate-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0071-simplify-path) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0289-game-of-life](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0495-teemo-attacking) |
