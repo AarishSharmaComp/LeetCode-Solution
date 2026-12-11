@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0045-jump-game-ii) |
 | [0063-unique-paths-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
 | [0085-maximal-rectangle](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0091-decode-ways) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0031-next-permutation) |
 | [0041-first-missing-positive](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0056-merge-intervals) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0330-patching-array](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0330-patching-array) |
 | [0397-integer-replacement](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0397-integer-replacement) |
