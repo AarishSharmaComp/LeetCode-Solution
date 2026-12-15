@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0043-multiply-strings) |
 | [0089-gray-code](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0089-gray-code) |
 | [0224-basic-calculator](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0224-basic-calculator) |
@@ -580,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0029-divide-two-integers) |
 | [0089-gray-code](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0090-subsets-ii) |
 | [0397-integer-replacement](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0397-integer-replacement) |
