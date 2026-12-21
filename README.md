@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
 | [0085-maximal-rectangle](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0091-decode-ways) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0330-patching-array](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0330-patching-array) |
 | [0397-integer-replacement](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0397-integer-replacement) |
