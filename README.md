@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
@@ -424,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0079-word-search) |
@@ -440,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0289-game-of-life](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0495-teemo-attacking) |
