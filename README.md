@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0396-rotate-function) |
 | [0398-random-pick-index](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0398-random-pick-index) |
 | [0504-base-7](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0504-base-7) |
+| [3894-traffic-signal-color](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0409-longest-palindrome) |
 | [0420-strong-password-checker](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0420-strong-password-checker) |
 | [0504-base-7](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0504-base-7) |
+| [3894-traffic-signal-color](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0289-game-of-life](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/0495-teemo-attacking) |
+| [3894-traffic-signal-color](https://github.com/AarishSharmaComp/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
